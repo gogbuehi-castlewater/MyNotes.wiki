@@ -1,4 +1,5 @@
 # Welcome to the MyNotes wiki!
 `Hello`
 
-Link to other place
+Link to other Automation Page
+ - [[Automation Page|Automation-Page]]
